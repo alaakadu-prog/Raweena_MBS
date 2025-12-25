@@ -1,0 +1,81 @@
+body {
+    font-family: Tahoma;
+    background-color: #f4f6f8;
+    margin: 20px;
+    text-align: right;
+}
+
+.student-info {
+    background-color: #e8f5e9;
+    padding: 10px;
+    border-radius: 10px;
+    width: fit-content;
+    margin-bottom: 15px;
+}
+
+.navbar {
+    background-color: #1b5e20;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.navbar a:hover {
+    background-color: #2e7d32;
+}
+
+header {
+    background-color: #2e7d32;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #1b5e20;
+}
+
+p, li {
+    font-size: 18px;
+}
+
+.small-img {
+    width: 200px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.large-img {
+    width: 350px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+form {
+    background-color: white;
+    padding: 20px;
+    width: 400px;
+    border-radius: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
